@@ -32,6 +32,7 @@ DEFAULT_METRICS = ("relative", "absolute_max", "absolute_mean")
 CLAMP_EXPERIMENTS = {
     1: {1: "cl1_sf25_d1_r0", 3: "cl3_sf25_d1_r0", 9: "cl9_sf25_d1_r0"},
     5: {1: "cl1_sf25_d5_r0", 3: "cl3_sf25_d5_r0", 9: "cl9_sf25_d5_r0"},
+    10: {1: "cl1_sf25_d10_r0", 3: "cl3_sf25_d10_r0", 9: "cl9_sf25_d10_r0"}
 }
 DISPLACEMENT_EXPERIMENTS = {
     1: "cl3_sf25_d1_r0",
@@ -41,6 +42,7 @@ DISPLACEMENT_EXPERIMENTS = {
 CL9_DISPLACEMENT_EXPERIMENTS = {
     1: "cl9_sf25_d1_r0",
     5: "cl9_sf25_d5_r0",
+    10: "cl9_sf25_d10_r0",
 }
 GRID_EXPERIMENTS = {3: DISPLACEMENT_EXPERIMENTS, 9: CL9_DISPLACEMENT_EXPERIMENTS}
 

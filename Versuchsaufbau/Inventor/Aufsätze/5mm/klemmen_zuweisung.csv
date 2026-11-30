@@ -1,0 +1,11 @@
+Case,Klemme_1,Klemme_2,Klemme_3,Klemme_4,Klemme_5,Klemme_6,Klemme_7,Klemme_8,Klemme_9
+1,A16_dx5_dy0_dz-5,A22_dx-5_dy5_dz5,A23_dx5_dy-5_dz-5,A05_dx0_dy5_dz0,A21_dx-5_dy5_dz-5,A16_dx5_dy0_dz-5,A26_dx5_dy5_dz5,A13_dx0_dy5_dz-5,A09_dx-5_dy0_dz5
+2,A26_dx5_dy5_dz5,A06_dx5_dy0_dz0,A17_dx5_dy0_dz5,A02_dx0_dy-5_dz0,A07_dx-5_dy-5_dz0,A02_dx0_dy-5_dz0,A23_dx5_dy-5_dz-5,A06_dx5_dy0_dz0,A13_dx0_dy5_dz-5
+3,A22_dx-5_dy5_dz5,A24_dx5_dy-5_dz5,A20_dx-5_dy-5_dz5,A19_dx-5_dy-5_dz-5,A03_dx0_dy0_dz-5,A22_dx-5_dy5_dz5,A12_dx0_dy-5_dz5,A25_dx5_dy5_dz-5,A16_dx5_dy0_dz-5
+4,A11_dx0_dy-5_dz-5,A20_dx-5_dy-5_dz5,A07_dx-5_dy-5_dz0,A24_dx5_dy-5_dz5,A18_dx5_dy5_dz0,A18_dx5_dy5_dz0,A15_dx5_dy-5_dz0,A15_dx5_dy-5_dz0,A07_dx-5_dy-5_dz0
+5,A09_dx-5_dy0_dz5,A04_dx0_dy0_dz5,A25_dx5_dy5_dz-5,A13_dx0_dy5_dz-5,A24_dx5_dy-5_dz5,A26_dx5_dy5_dz5,A21_dx-5_dy5_dz-5,A19_dx-5_dy-5_dz-5,A23_dx5_dy-5_dz-5
+6,A25_dx5_dy5_dz-5,A03_dx0_dy0_dz-5,A18_dx5_dy5_dz0,A01_dx-5_dy0_dz0,A26_dx5_dy5_dz5,A05_dx0_dy5_dz0,A02_dx0_dy-5_dz0,A01_dx-5_dy0_dz0,A03_dx0_dy0_dz-5
+7,A07_dx-5_dy-5_dz0,A12_dx0_dy-5_dz5,A07_dx-5_dy-5_dz0,A23_dx5_dy-5_dz-5,A25_dx5_dy5_dz-5,A07_dx-5_dy-5_dz0,A21_dx-5_dy5_dz-5,A03_dx0_dy0_dz-5,A05_dx0_dy5_dz0
+8,A07_dx-5_dy-5_dz0,A00_dx0_dy0_dz0,A16_dx5_dy0_dz-5,A02_dx0_dy-5_dz0,A02_dx0_dy-5_dz0,A22_dx-5_dy5_dz5,A24_dx5_dy-5_dz5,A23_dx5_dy-5_dz-5,A22_dx-5_dy5_dz5
+9,A24_dx5_dy-5_dz5,A09_dx-5_dy0_dz5,A00_dx0_dy0_dz0,A19_dx-5_dy-5_dz-5,A01_dx-5_dy0_dz0,A09_dx-5_dy0_dz5,A07_dx-5_dy-5_dz0,A25_dx5_dy5_dz-5,A01_dx-5_dy0_dz0
+10,A26_dx5_dy5_dz5,A26_dx5_dy5_dz5,A18_dx5_dy5_dz0,A21_dx-5_dy5_dz-5,A26_dx5_dy5_dz5,A14_dx0_dy5_dz5,A14_dx0_dy5_dz5,A08_dx-5_dy0_dz-5,A18_dx5_dy5_dz0
