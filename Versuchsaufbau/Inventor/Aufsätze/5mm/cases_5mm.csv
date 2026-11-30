@@ -1,4 +1,4 @@
-Member, dx, dy, dz, AdapterID
+Member, dx, dy, dz, PartNumber
 0, 0, 0, 0, A00_dx0_dy0_dz0
 1, -5, 0, 0, A01_dx-5_dy0_dz0
 2, 0, -5, 0, A02_dx0_dy-5_dz0
